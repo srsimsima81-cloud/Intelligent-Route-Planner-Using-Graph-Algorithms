@@ -216,23 +216,7 @@ Algorithm Used:
 
 Dijkstra's Algorithm
 
-## 📸 Screenshots
 
-### Homepage
-
-images/homepage.png
-
-### Route Result
-
-images/shortest_route.png
-
-### BFS and DFS Traversal
-
-images/bfs_dfs.png
-
-### Graph Visualization
-
-images/graph_visualization.png
 
 ## 📚 Learning Outcomes
 
