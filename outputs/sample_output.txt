@@ -1,0 +1,19 @@
+INTELLIGENT ROUTE PLANNER OUTPUT
+
+Source: A
+Destination: F
+
+Shortest Route:
+A -> B -> D -> E -> F
+
+Total Distance:
+14 km
+
+BFS Traversal:
+A -> B -> C -> D -> E -> F
+
+DFS Traversal:
+A -> B -> D -> C -> E -> F
+
+Algorithm Used:
+Dijkstra Shortest Path Algorithm

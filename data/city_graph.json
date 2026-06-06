@@ -1,0 +1,53 @@
+{
+  "locations": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+
+  "roads": [
+    {
+      "source": "A",
+      "destination": "B",
+      "distance": 4
+    },
+    {
+      "source": "A",
+      "destination": "C",
+      "distance": 2
+    },
+    {
+      "source": "B",
+      "destination": "D",
+      "distance": 5
+    },
+    {
+      "source": "C",
+      "destination": "D",
+      "distance": 8
+    },
+    {
+      "source": "C",
+      "destination": "E",
+      "distance": 10
+    },
+    {
+      "source": "D",
+      "destination": "E",
+      "distance": 2
+    },
+    {
+      "source": "D",
+      "destination": "F",
+      "distance": 6
+    },
+    {
+      "source": "E",
+      "destination": "F",
+      "distance": 3
+    }
+  ]
+}
