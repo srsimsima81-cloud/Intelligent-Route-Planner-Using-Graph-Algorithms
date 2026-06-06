@@ -88,23 +88,32 @@ Route Summary
 
 ## 📂 Project Structure
 
+```text
 Intelligent-Route-Planner-Using-Graph-Algorithms/
+│
 ├── app.py
 ├── requirements.txt
 ├── README.md
+│
 ├── data/
-│ └── city_graph.json
+│   └── city_graph.json
+│
 ├── outputs/
-│ └── sample_output.txt
+│   └── sample_output.txt
+│
 ├── reports/
-│ └── route_summary_report.md
+│   └── route_summary_report.md
+│
 ├── images/
+│
 ├── docs/
-│ ├── architecture.md
-│ ├── algorithm_explanation.md
-│ └── future_enhancements.md
+│   ├── architecture.md
+│   ├── algorithm_explanation.md
+│   └── future_enhancements.md
+│
 └── src/
-└── graph_algorithms.py
+    └── graph_algorithms.py
+```
 
 ## 🔍 Algorithms Used
 
